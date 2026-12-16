@@ -1,0 +1,5 @@
+# 本地预览与备份，不进仓库
+2026年LLM现状_预览.html
+*.bak
+__pycache__/
+.DS_Store
