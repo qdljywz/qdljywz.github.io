@@ -4,3 +4,8 @@ theme: minima
 lang: zh-CN
 markdown: kramdown
 show_excerpts: true
+
+# 工作文档不发布为网页
+exclude:
+  - 写作风格参考.md
+  - _work/

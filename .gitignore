@@ -4,3 +4,4 @@ _work/
 *.bak
 __pycache__/
 .DS_Store
+写作风格参考.md
